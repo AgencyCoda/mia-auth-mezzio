@@ -2,7 +2,7 @@
 
 namespace Mia\Auth\Helper;
 
-use Kreait\Firebase\Exception\Auth\FailedToVerifyToken;
+use Firebase\Auth\Token\Exception\InvalidToken;
 use Kreait\Firebase\Factory;
 
 /**
@@ -34,7 +34,7 @@ class FirebaseHelper
         } catch (\InvalidArgumentException $e) {
             //echo 'The token could not be parsed: '.$e->getMessage();
             return null;
-        } catch (FailedToVerifyToken $e) {
+        } catch (InvalidToken $e) {
             //echo 'The token is invalid: '.$e->getMessage();
             return null;
         }
