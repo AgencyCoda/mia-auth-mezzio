@@ -14,7 +14,7 @@
         "agencycoda/mia-core-mezzio": "dev-php85",
         "agencycoda/mia-eloquent-mezzio": "dev-php85",
         "firebase/php-jwt": "^7.0",
-        "kreait/firebase-php": "^7.5.0"
+        "kreait/firebase-php": "^8.0"
     },
 
     "autoload": {
